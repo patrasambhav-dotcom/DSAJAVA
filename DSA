@@ -1,0 +1,1554 @@
+class Node
+{
+	int data;
+	Node next;
+}
+class Node3
+{
+	public static void main(String args[])
+	{
+		Node F=new Node();
+		Node S=new Node();
+		Node T=new Node();
+		F.data=10;
+		F.next=S;
+		S.data=20;
+		S.next=T;
+		T.data=30;
+		T.next=null;
+
+		Node ptr=F;
+		while(ptr!=null)
+		{
+			System.out.println(ptr.data);
+			ptr=ptr.next;
+		}
+
+
+	}
+}
+
+import java.util.*;
+class Node
+{
+	int data;
+	Node next;
+}
+class NodeTest
+{
+	public static void main(String args[])
+	{
+		Scanner sc=new Scanner(System.in);
+		Node head=null, cur=null, ptr=null;
+		char ch='y';
+		int c=0;
+		while(ch=='y')
+		{
+			c=c+1;
+			cur=new Node();
+			System.out.println("enter node"+c+" data");
+			cur.data=sc.nextInt();
+			cur.next=null;
+			if(head==null)
+			{
+				head=cur;
+			}
+			else{
+				ptr.next=cur;
+			}
+			ptr=cur;
+			System.out.println("Do you want to create next, if yes then press y");
+			ch=sc.next().charAt(0);
+		}
+		System.out.println("elements are: ");
+		ptr=head;
+		while(ptr!=null)
+		{
+			System.out.println(ptr.data);
+			ptr=ptr.next;
+		}
+
+	}
+}
+
+import java.util.*;
+class Node
+{
+	int data;
+	Node next;
+}
+class SL
+{
+	static Node head;
+	static void create()
+	{
+		Scanner sc=new Scanner(System.in);
+		Node  cur=null, ptr=null;
+			char ch='y';
+			int c=0;
+			while(ch=='y')
+			{
+				c=c+1;
+				cur=new Node();
+				System.out.println("enter node"+c+" data");
+				cur.data=sc.nextInt();
+				cur.next=null;
+				if(head==null)
+				{
+					head=cur;
+				}
+				else{
+					ptr.next=cur;
+				}
+				ptr=cur;
+				System.out.println("Do you want to create next, if yes then press y");
+				ch=sc.next().charAt(0);
+			}
+	}
+	static void disp()
+	{
+		System.out.println("elements are: ");
+		Node ptr=head;
+		while(ptr!=null)
+		{
+			System.out.println(ptr.data);
+			ptr=ptr.next;
+		}
+	}
+}
+class NodeTest
+{
+	public static void main(String args[])
+	{
+		SL.create();
+		SL.disp();
+		
+		
+
+	}
+}
+import java.util.*;
+class Node
+{
+	int data;
+	Node next;
+}
+class SL
+{
+	static Node head; //this means SL has a Node
+	static void create()
+	{
+		Scanner sc=new Scanner(System.in);
+		Node  cur=null, ptr=null;
+			char ch='y';
+			int c=0;
+			while(ch=='y')
+			{
+				c=c+1;
+				cur=new Node();
+				System.out.println("enter node"+c+" data:");
+				cur.data=sc.nextInt();
+				cur.next=null;
+				if(head==null)
+				{
+					head=cur;
+				}
+				else{
+					ptr.next=cur;
+				}
+				ptr=cur;
+				System.out.println("Do you want to create next, if yes then press y");
+				ch=sc.next().charAt(0);
+			}
+	}
+
+	static void insertBeg(int ele){
+              Node cur=new Node();
+              cur.data=ele;
+              cur.next=head;
+              head=cur;
+              System.out.println(ele+" data inserted at the beginning!");
+
+	}
+	static void disp()
+	{
+		System.out.println("elements are: ");
+		Node ptr=head;
+		while(ptr!=null)
+		{
+			System.out.println(ptr.data);
+			ptr=ptr.next;
+		}
+	}
+}
+class InsertBeg
+{
+	public static void main(String args[])
+	{
+		SL.create();
+		SL.disp();
+		SL.insertBeg(5);
+		SL.disp();
+		
+		
+
+	}
+}
+
+import java.util.*;
+class Node
+{
+	int data;
+	Node next;
+}
+class SL
+{
+	static Node head; //this means SL has a Node
+	static void create()
+	{
+		Scanner sc=new Scanner(System.in);
+		Node  cur=null, ptr=null;
+			char ch='y';
+			int c=0;
+			while(ch=='y')
+			{
+				c=c+1;
+				cur=new Node();
+				System.out.println("enter node"+c+" data:");
+				cur.data=sc.nextInt();
+				cur.next=null;
+				if(head==null)
+				{
+					head=cur;
+				}
+				else{
+					ptr.next=cur;
+				}
+				ptr=cur;
+				System.out.println("Do you want to create next, if yes then press y");
+				ch=sc.next().charAt(0);
+			}
+	}
+	static void insertEnd(int ele){
+		Node cur=new Node();
+		cur.data=ele;
+		cur.next=null;
+		if(head==null)
+		{
+			
+			head=cur;
+			return ;
+		}
+		Node ptr=head;
+		while(ptr.next!=null)
+		{
+			ptr=ptr.next;
+		}
+		ptr.next=cur;
+		System.out.println(ele+" data inserted at the end!");
+
+	}
+	static void disp()
+	{
+		System.out.println("elements are: ");
+		Node ptr=head;
+		while(ptr!=null)
+		{
+			System.out.println(ptr.data);
+			ptr=ptr.next;
+		}
+	}
+}
+class InsertEnd
+{
+	public static void main(String args[])
+	{
+		SL.create();
+		SL.disp();
+		SL.insertEnd(7);
+		SL.disp();
+
+
+		
+		
+
+	}
+}
+
+
+
+import java.util.*;
+class Node
+{
+	int data;
+	Node next;
+}
+class SL
+{
+	static Node head; //this means SL has a Node
+	static void create()
+	{
+		Scanner sc=new Scanner(System.in);
+		Node  cur=null, ptr=null;
+			char ch='y';
+			int c=0;
+			while(ch=='y')
+			{
+				c=c+1;
+				cur=new Node();
+				System.out.println("enter node"+c+" data:");
+				cur.data=sc.nextInt();
+				cur.next=null;
+				if(head==null)
+				{
+					head=cur;
+				}
+				else
+				{
+					ptr.next=cur;
+				}
+				ptr=cur;
+				System.out.println("Do you want to create next, if yes then press y");
+				ch=sc.next().charAt(0);
+			}
+	}
+	static void deleteBeg(){
+		
+		
+		if(head==null)
+		{
+			
+			System.out.println("no elements present");
+			return ;
+		}
+		else
+		
+		{
+			head=head.next;
+	
+		System.out.println("successfully deleted at the beg!");
+	}
+
+	}
+	static void disp()
+	{
+		System.out.println("elements are: ");
+		Node ptr=head;
+		while(ptr!=null)
+		{
+			System.out.println(ptr.data);
+			ptr=ptr.next;
+		}
+	}
+}
+class DeleteBeg
+{
+	public static void main(String args[])
+	{
+		SL.create();
+		SL.disp();
+		SL.deleteBeg();
+		SL.disp();
+
+
+		
+		
+
+	}
+}
+
+import java.util.*;
+class Node
+{
+	int data;
+	Node next;
+}
+class SL
+{
+	static Node head; //this means SL has a Node
+	static void create()
+	{
+		Scanner sc=new Scanner(System.in);
+		Node cur=null, ptr=null;
+			char ch='y';
+			int c=0;
+			while(ch=='y')
+			{
+				c=c+1;
+				cur=new Node();
+				System.out.println("enter node"+c+" data:");
+				cur.data=sc.nextInt();
+				cur.next=null;
+				if(head==null)
+				{
+					head=cur;
+				}
+				else
+				{
+					ptr.next=cur;
+				}
+				ptr=cur;
+				System.out.println("Do you want to create next, if yes then press y");
+				ch=sc.next().charAt(0);
+			}
+	}
+	static void deleteEnd(){
+		
+		
+		if(head==null)
+		{
+			
+			System.out.println("no elements present");
+			return ;
+		}
+		Node ptr=head;
+		if(head.next==null)
+		{
+             System.out.println("deleted element="+head.data);
+             head=null;
+             return;
+		
+		}
+		while(ptr.next.next!=null)
+		{
+			ptr=ptr.next;
+		}
+
+		   System.out.println("\nelement "+ptr.next.data+" successfully deleted at the end!");
+		   ptr.next=null;
+	}
+
+	
+	static void disp()
+	{
+		System.out.println("elements are: ");
+		Node ptr=head;
+		while(ptr!=null)
+		{
+			System.out.println(ptr.data);
+			ptr=ptr.next;
+		}
+	}
+}
+class DeleteEnd
+{
+	public static void main(String args[])
+	{
+		SL.create();
+		SL.disp();
+		SL.deleteEnd();
+		SL.disp();
+        SL.deleteEnd(); //this will print "no elements present" if we only enter 1 node
+        SL.disp();
+
+		
+		
+
+	}
+}
+
+
+search element
+
+
+
+import java.util.*;
+class Node
+{
+	int data;
+	Node next;
+}
+class SL
+{
+	static Node head; //this means SL has a Node
+	static void create()
+	{
+		Scanner sc=new Scanner(System.in);
+		Node cur=null, ptr=null;
+			char ch='y';
+			int c=0;
+			while(ch=='y')
+			{
+				c=c+1;
+				cur=new Node();
+				System.out.println("enter node"+c+" data:");
+				cur.data=sc.nextInt();
+				cur.next=null;
+				if(head==null)
+				{
+					head=cur;
+				}
+				else
+				{
+					ptr.next=cur;
+				}
+				ptr=cur;
+				System.out.println("Do you want to create next, if yes then press y");
+				ch=sc.next().charAt(0);
+			}
+	}
+	static void searchEle(int ele)
+	{
+		if(head==null)
+		{
+			System.out.println("no elements present in the linked list");
+			return;
+		}
+		Node ptr=head;
+		int p=0, c=0;
+		while(ptr!=null)
+		{
+			p++;
+			if(ptr.data==ele)
+			{
+				
+				System.out.println("element found in position "+p);
+				c++;
+				// break; //break is used here for one time search
+			}
+			ptr=ptr.next;
+		}
+		if(c==0)
+		{
+			System.out.println("the entered element is not present");
+		}
+		else
+		{
+			System.out.println("entered element is found "+c+" times");
+		}
+
+		   
+	}
+
+	
+	static void disp()
+	{
+		System.out.println("elements are: ");
+		Node ptr=head;
+		while(ptr!=null)
+		{
+			System.out.println(ptr.data);
+			ptr=ptr.next;
+		}
+	}
+}
+class SearchEle
+{
+	public static void main(String args[])
+	{
+		SL.create();
+		SL.disp();
+		SL.searchEle(9);
+		
+        
+
+		
+		
+
+	}
+}
+
+
+search and replace
+
+import java.util.*;
+class Node
+{
+	int data;
+	Node next;
+}
+class SL
+{
+	static Node head; //this means SL has a Node
+	static void create()
+	{
+		Scanner sc=new Scanner(System.in);
+		Node cur=null, ptr=null;
+			char ch='y';
+			int c=0;
+			while(ch=='y')
+			{
+				c=c+1;
+				cur=new Node();
+				System.out.println("enter node"+c+" data:");
+				cur.data=sc.nextInt();
+				cur.next=null;
+				if(head==null)
+				{
+					head=cur;
+				}
+				else
+				{
+					ptr.next=cur;
+				}
+				ptr=cur;
+				System.out.println("Do you want to create next, if yes then press y");
+				ch=sc.next().charAt(0);
+			}
+	}
+	static void searchReplace(int ele,int rep)
+	{
+	
+		if(head==null)
+		{
+			System.out.println("no elements present in the linked list");
+			return;
+		}
+		Node ptr=head;
+		int c=0;
+		while(ptr!=null)
+		{
+			
+			if(ptr.data==ele)
+			{
+				c++;
+
+			   ptr.data=rep;
+			   // break;  //break is used here to replace only one time
+			}
+			ptr=ptr.next;
+		}
+		System.out.println(ele+" is replaced by "+rep+" "+c+" times");
+
+		   
+	}
+
+	
+	static void disp()
+	{
+		System.out.println("elements are: ");
+		Node ptr=head;
+		while(ptr!=null)
+		{
+			System.out.println(ptr.data);
+			ptr=ptr.next;
+		}
+	}
+}
+class SearchReplace
+{
+	public static void main(String args[])
+	{
+		SL.create();
+		SL.disp();
+		SL.searchReplace(9, 19);
+		SL.disp();
+		
+        
+
+		
+		
+
+	}
+}
+
+delete any position
+
+
+
+		// import java.util.*;
+		// class Node
+		// {
+		// 	int data;
+		// 	Node next;
+		// }
+		// class SL
+		// {
+		// 	static Node head; //this means SL has a Node
+		// 	static void create()
+		// 	{
+		// 		Scanner sc=new Scanner(System.in);
+		// 		Node cur=null, ptr=null;
+		// 			char ch='y';
+		// 			int c=0;
+		// 			while(ch=='y')
+		// 			{
+		// 				c=c+1;
+		// 				cur=new Node();
+		// 				System.out.println("enter node"+c+" data:");
+		// 				cur.data=sc.nextInt();
+		// 				cur.next=null;
+		// 				if(head==null)
+		// 				{
+		// 					head=cur;
+		// 				}
+		// 				else
+		// 				{
+		// 					ptr.next=cur;
+		// 				}
+		// 				ptr=cur;
+		// 				System.out.println("Do you want to create next, if yes then press y");
+		// 				ch=sc.next().charAt(0);
+		// 			}
+		// 	}
+		// 	static int count(){
+
+		// 		int c=0;
+		// 		if(head==null)
+		// 		{
+
+		// 			System.out.println("no elements present in the LL");
+		// 			return 0;
+		// 		}
+		// 		Node ptr=head;
+		// 		while(ptr!=null)
+		// 		{
+		// 			ptr=ptr.next;
+		// 			c=c+1;
+		// 		}
+
+		// 		   return c;
+
+		// 	}
+		// 	static void deleteAnyPos(int p)
+		// 	{
+		// 		if(head==null)
+		// 		{
+		// 			System.out.println("no elements present in the LL");
+		// 			return;
+		// 		}
+
+
+		// 		int c=count();
+
+		// 		if(p>c || p<1)
+		// 		{
+		// 			System.out.println("invalid postion!");
+		// 			return ;
+		// 		}
+		// 			Node ptr=head;
+		// 			int i=1;
+		// 		while(i<(p-1))
+		// 		{
+		// 			i=i+1;
+		// 			ptr=ptr.next;
+		// 		}
+		// 		System.out.println("deleted element="+ptr.next.data);
+		// 	    ptr.next=ptr.next.next;
+
+
+
+
+		// 	}
+
+
+
+		// 	static void disp()
+		// 	{
+		// 		System.out.println("elements are: ");
+		// 		Node ptr=head;
+		// 		while(ptr!=null)
+		// 		{
+		// 			System.out.println(ptr.data);
+		// 			ptr=ptr.next;
+		// 		}
+		// 	}
+		// }
+		// class DeleteAnyPosition
+		// {
+		// 	public static void main(String args[])
+		// 	{
+		// 		SL.create();
+		// 		SL.disp();
+		// 		SL.deleteAnyPos(1);
+		// 		SL.disp();
+
+
+
+
+
+
+
+		// 	}
+		// }
+
+
+
+
+
+
+
+
+
+import java.util.*;
+class Node
+{
+	int data;
+	Node next;
+}
+class SL
+{
+			static Node head; //this means SL has a Node
+			static void create()
+			{
+				Scanner sc=new Scanner(System.in);
+				Node cur=null, ptr=null;
+				char ch='y';
+				int c=0;
+				while(ch=='y')
+				{
+					c=c+1;
+					cur=new Node();
+					System.out.println("enter node"+c+" data:");
+					cur.data=sc.nextInt();
+					cur.next=null;
+					if(head==null)
+					{
+						head=cur;
+					}
+					else
+					{
+						ptr.next=cur;
+					}
+					ptr=cur;
+					System.out.println("Do you want to create next, if yes then press y");
+					ch=sc.next().charAt(0);
+				}
+			}
+			static int count(){
+				
+				int c=0;
+				if(head==null)
+				{
+					
+					System.out.println("no elements present in the LL");
+					return 0;
+				}
+				Node ptr=head;
+				while(ptr!=null)
+				{
+					ptr=ptr.next;
+					c=c+1;
+				}
+
+				return c;
+
+			}
+			static void deleteAnyPos(int p) {
+				if (head == null) {
+					System.out.println("no elements present in the LL");
+					return;
+				}
+
+				int c = count();
+
+				if (p > c || p < 1) {
+					System.out.println("invalid position!");
+					return;
+				}
+
+	    // CASE 1: Deleting the first node
+				if (p == 1) {
+					System.out.println("deleted element=" + head.data);
+	        head = head.next; // Move head to the second node
+	        return;
+	    }
+
+	    // CASE 2: Deleting any other node (your existing logic)
+	    Node ptr = head;
+	    int i = 1;
+	    while (i < (p - 1)) {
+	    	ptr = ptr.next;
+	    	i++;
+	    }
+	    
+	    // Check if ptr.next is not null before accessing data
+	    if (ptr.next != null) {
+	    	System.out.println("deleted element=" + ptr.next.data);
+	    	ptr.next = ptr.next.next;
+	    }
+	}
+
+
+	static void disp()
+	{
+		System.out.println("elements are: ");
+		Node ptr=head;
+		while(ptr!=null)
+		{
+			System.out.println(ptr.data);
+			ptr=ptr.next;
+		}
+	}
+}
+class DeleteAnyPosition
+{
+	public static void main(String args[])
+	{
+		SL.create();
+		SL.disp();
+		SL.deleteAnyPos(1);
+		SL.disp();
+
+		
+
+
+
+
+
+
+
+
+	}
+}
+
+
+sum
+
+
+import java.util.*;
+class Node
+{
+	int data;
+	Node next;
+}
+class SL
+{
+	static Node head; //this means SL has a Node
+	static void create()
+	{
+		Scanner sc=new Scanner(System.in);
+		Node cur=null, ptr=null;
+			char ch='y';
+			int c=0;
+			while(ch=='y')
+			{
+				c=c+1;
+				cur=new Node();
+				System.out.println("enter node"+c+" data:");
+				cur.data=sc.nextInt();
+				cur.next=null;
+				if(head==null)
+				{
+					head=cur;
+				}
+				else
+				{
+					ptr.next=cur;
+				}
+				ptr=cur;
+				System.out.println("Do you want to create next, if yes then press y");
+				ch=sc.next().charAt(0);
+			}
+	}
+	static void sum_node(){
+		
+		int sum=0;
+		if(head==null)
+		{
+			
+			System.out.println("no elements present");
+			return ;
+		}
+		Node ptr=head;
+		while(ptr!=null)
+		{
+			
+		
+			sum=sum+ptr.data;
+				ptr=ptr.next;
+
+		}
+
+		   System.out.println("sum of all the elements= "+sum);
+		   
+	}
+
+	
+	static void disp()
+	{
+		System.out.println("elements are: ");
+		Node ptr=head;
+		while(ptr!=null)
+		{
+			System.out.println(ptr.data);
+			ptr=ptr.next;
+		}
+	}
+}
+class SumNode
+{
+	public static void main(String args[])
+	{
+		SL.create();
+		SL.disp();
+		SL.sum_node();
+		
+        
+
+		
+		
+
+	}
+}
+
+search and delete all location
+
+
+
+import java.util.*;
+class Node
+{
+	int data;
+	Node next;
+}
+class SL
+{
+	static Node head; //this means SL has a Node
+	static void create()
+	{
+		Scanner sc=new Scanner(System.in);
+		Node cur=null, ptr=null;
+		char ch='y';
+		int c=0;
+		while(ch=='y')
+		{
+			c=c+1;
+			cur=new Node();
+			System.out.println("enter node"+c+" data:");
+			cur.data=sc.nextInt();
+			cur.next=null;
+			if(head==null)
+			{
+				head=cur;
+			}
+			else
+			{
+				ptr.next=cur;
+			}
+			ptr=cur;
+			System.out.println("Do you want to create next, if yes then press y");
+			ch=sc.next().charAt(0);
+		}
+	}
+	
+	static void searchDelall(int ele) {
+		if (head == null) {
+			System.out.println("List is empty.");
+			return;
+		}
+		while(head.data==ele)
+		{
+			head=head.next;
+		}
+		Node ptr=head;
+		Node temp=ptr;
+		while(ptr!=null)
+		{
+
+			if(ptr.data==ele)
+			{
+                 temp.next=ptr.next;
+                 ptr=temp.next;
+                 continue;
+			}
+			temp=ptr;
+			ptr=ptr.next;
+		}
+
+	}
+
+
+   
+
+static void disp()
+{
+	System.out.println("elements are: ");
+	Node ptr=head;
+	while(ptr!=null)
+	{
+		System.out.println(ptr.data);
+		ptr=ptr.next;
+	}
+}
+}
+class SearchDelAll
+{
+	public static void main(String args[])
+	{
+		SL.create();
+		SL.disp();
+		SL.searchDelall(9);
+		SL.disp();
+
+
+	}
+}
+
+delete all position
+
+
+import java.util.*;
+class Node
+{
+	int data;
+	Node next;
+}
+class SL
+{
+			static Node head; //this means SL has a Node
+			static void create()
+			{
+				Scanner sc=new Scanner(System.in);
+				Node cur=null, ptr=null;
+				char ch='y';
+				int c=0;
+				while(ch=='y')
+				{
+					c=c+1;
+					cur=new Node();
+					System.out.println("enter node"+c+" data:");
+					cur.data=sc.nextInt();
+					cur.next=null;
+					if(head==null)
+					{
+						head=cur;
+					}
+					else
+					{
+						ptr.next=cur;
+					}
+					ptr=cur;
+					System.out.println("Do you want to create next, if yes then press y");
+					ch=sc.next().charAt(0);
+				}
+			}
+			static int count(){
+				
+				int c=0;
+				if(head==null)
+				{
+					
+					System.out.println("no elements present in the LL");
+					return 0;
+				}
+				Node ptr=head;
+				while(ptr!=null)
+				{
+					ptr=ptr.next;
+					c=c+1;
+				}
+
+				return c;
+
+			}
+			static void deleteAnyPos(int p) {
+				if (head == null) {
+					System.out.println("no elements present in the LL");
+					return;
+				}
+
+				int c = count();
+
+				if (p > c || p < 1) {
+					System.out.println("invalid position!");
+					return;
+				}
+
+	    // CASE 1: Deleting the first node
+				if (p == 1) {
+					System.out.println("deleted element=" + head.data);
+	        head = head.next; // Move head to the second node
+	        return;
+	    }
+
+	    // CASE 2: Deleting any other node
+	    Node ptr = head;
+	    int i = 1;
+	    while (i < (p - 1)) {
+	    	ptr = ptr.next;
+	    	i++;
+	    }
+	    
+	    // Check if ptr.next is not null before accessing data
+	    if (ptr.next != null) {
+	    	System.out.println("deleted element=" + ptr.next.data);
+	    	ptr.next = ptr.next.next;
+	    }
+	}
+
+
+	static void disp()
+	{
+		System.out.println("elements are: ");
+		Node ptr=head;
+		while(ptr!=null)
+		{
+			System.out.println(ptr.data);
+			ptr=ptr.next;
+		}
+	}
+}
+class DeleteAnyPosition
+{
+	public static void main(String args[])
+	{
+		SL.create();
+		SL.disp();
+		SL.deleteAnyPos(1);
+		SL.disp();
+
+		
+
+
+
+
+
+
+
+
+	}
+}
+
+
+insert any position
+
+
+import java.util.*;
+class Node
+{
+	int data;
+	Node next;
+}
+class SL
+{
+			static Node head; //this means SL has a Node
+			static void create()
+			{
+				Scanner sc=new Scanner(System.in);
+				Node cur=null, ptr=null;
+				char ch='y';
+				int c=0;
+				while(ch=='y')
+				{
+					c=c+1;
+					cur=new Node();
+					System.out.println("enter node"+c+" data:");
+					cur.data=sc.nextInt();
+					cur.next=null;
+					if(head==null)
+					{
+						head=cur;
+					}
+					else
+					{
+						ptr.next=cur;
+					}
+					ptr=cur;
+					System.out.println("Do you want to create next, if yes then press y");
+					ch=sc.next().charAt(0);
+				}
+			}
+			static int count(){
+				
+				int c=0;
+				if(head==null)
+				{
+					
+					System.out.println("no elements present in the LL");
+					return 0;
+				}
+				Node ptr=head;
+				while(ptr!=null)
+				{
+					ptr=ptr.next;
+					c=c+1;
+				}
+
+				return c;
+
+			}
+			static void InsertAnyPos(int p, int ele) {
+				Node cur=new Node();
+				if (head == null) {
+					System.out.println("no elements present in the LL");
+					return;
+				}
+
+				int c = count();
+
+				if (p > c+1 || p < 1) {
+					System.out.println("invalid position!");
+					return;
+				}
+				System.out.println("inserted element=" + ele);
+	    // CASE 1: Inserting the first node
+				if (p == 1) {
+					cur.data=ele;
+					cur.next=head;
+					head=cur;
+					
+					return;
+				}
+
+	    // CASE 2: Inserting any other node
+				Node ptr = head;
+				int i = 1;
+				while (i < (p - 1)) {
+					ptr = ptr.next;
+					i++;
+				}
+				
+
+				
+				
+				cur.data=ele;
+				cur.next = ptr.next;
+				ptr.next=cur;
+			}
+			
+
+
+			static void disp()
+			{
+				System.out.println("elements are: ");
+				Node ptr=head;
+				while(ptr!=null)
+				{
+					System.out.println(ptr.data);
+					ptr=ptr.next;
+				}
+			}
+		}
+		class InsertAnyPosition
+		{
+			public static void main(String args[])
+			{
+				SL.create();
+				SL.disp();
+				SL.InsertAnyPos(1, 35);
+				SL.disp();
+
+				
+
+
+
+
+
+
+
+
+			}
+		}
+
+
+delete duplicate element(continuous)
+
+
+
+
+
+
+import java.util.*;
+class Node
+{
+	int data;
+	Node next;
+}
+class SL
+{
+	static Node head; //this means SL has a Node
+	static void create()
+	{
+		Scanner sc=new Scanner(System.in);
+		Node cur=null, ptr=null;
+		char ch='y';
+		int c=0;
+		while(ch=='y')
+		{
+			c=c+1;
+			cur=new Node();
+			System.out.println("enter node"+c+" data:");
+			cur.data=sc.nextInt();
+			cur.next=null;
+			if(head==null)
+			{
+				head=cur;
+			}
+			else
+			{
+				ptr.next=cur;
+			}
+			ptr=cur;
+			System.out.println("Do you want to create next, if yes then press y");
+			ch=sc.next().charAt(0);
+		}
+	}
+	
+	static void delDuplCon() {
+		if (head == null) {
+			System.out.println("List is empty.");
+			return;
+		}
+	
+		Node ptr=head;
+		while(ptr!=null)
+		{
+
+              if(ptr.next==null)
+				{
+					break;
+				}
+			if(ptr.data==ptr.next.data)
+			{
+				if(ptr.next.next==null)
+				{
+					ptr.next=null;
+					break;
+				}
+				else
+				{
+                 ptr.next=ptr.next.next;
+
+                 continue;
+                 }
+			}
+			ptr=ptr.next;
+		}
+
+	}
+
+
+   
+
+static void disp()
+{
+	System.out.println("elements are: ");
+	Node ptr=head;
+	while(ptr!=null)
+	{
+		System.out.println(ptr.data);
+		ptr=ptr.next;
+	}
+}
+}
+class DelDuplCon
+{
+	public static void main(String args[])
+	{
+		SL.create();
+		SL.disp();
+		SL.delDuplCon();
+		SL.disp();
+
+
+	}
+}
+
+
+
+delete duplicate element(unsorted)
+
+
+import java.util.*;
+class Node
+{
+	int data;
+	Node next;
+}
+class SL
+{
+	static Node head; //this means SL has a Node
+	static void create()
+	{
+		Scanner sc=new Scanner(System.in);
+		Node cur=null, ptr=null;
+		char ch='y';
+		int c=0;
+		while(ch=='y')
+		{
+			c=c+1;
+			cur=new Node();
+			System.out.println("enter node"+c+" data:");
+			cur.data=sc.nextInt();
+			cur.next=null;
+			if(head==null)
+			{
+				head=cur;
+			}
+			else
+			{
+				ptr.next=cur;
+			}
+			ptr=cur;
+			System.out.println("Do you want to create next, if yes then press y");
+			ch=sc.next().charAt(0);
+		}
+	}
+	/*
+	static void delDupl() {
+		if (head == null) {
+			System.out.println("List is empty.");
+			return;
+		}
+	
+		Node ptr=head;
+		Node temp=ptr.next;
+		Node p=ptr;
+		while(temp!=null)
+		{
+			if(temp.next==null)
+				{
+					break;
+				}
+			if(ptr.data==temp.data)
+			{
+
+                p.next=temp.next;
+                temp=p.next;
+                continue;
+			}
+			p=p.next;
+		}
+
+	}
+	*/
+	static void delDupl() {
+    if (head == null) {
+        System.out.println("List is empty.");
+        return;
+    }
+
+    Node ptr = head;
+
+    while (ptr != null) {
+        Node temp = ptr;
+
+        while (temp.next != null) {
+            if (ptr.data == temp.next.data) {
+                temp.next = temp.next.next; // remove duplicate
+            } else {
+                temp = temp.next;
+            }
+        }
+
+        ptr = ptr.next;
+    }
+}
+
+
+   
+
+static void disp()
+{
+	System.out.println("elements are: ");
+	Node ptr=head;
+	while(ptr!=null)
+	{
+		System.out.println(ptr.data);
+		ptr=ptr.next;
+	}
+}
+}
+class DelDupl
+{
+	public static void main(String args[])
+	{
+		SL.create();
+		SL.disp();
+		SL.delDupl();
+		SL.disp();
+
+
+	}
+}

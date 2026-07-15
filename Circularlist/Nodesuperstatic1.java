@@ -7,17 +7,18 @@ class Node2
 class Nodetest
 {
 	static Node2 head;
-	static void create1()
+	static void create()
 	{
 		Scanner sc=new Scanner(System.in);
 		Node2 cur=null,ptr=null;
-		int c=0;
 		char ch='y';
+		int c=0;
 		while(ch=='y')
 		{
 			c=c+1;
 			cur=new Node2();
-			System.out.println("enter node "+c+" data");
+			System.out.println("enter data"+c+":");
+
 			cur.data=sc.nextInt();
 			cur.next=null;
 			if(head==null)
@@ -27,38 +28,35 @@ class Nodetest
 			else 
 			{
 				ptr.next=cur;
+				
 			}
 			ptr=cur;
-			System.out.println("Do you want to contiune if yes enter'y'else enter 'n' ");
+			ptr.next=head;
+			System.out.println("Continue ? enter y/n");
 			ch=sc.next().charAt(0);
+
 		}
-	}
-	static void inesrtbeg(int beg)
-	{
-		Node2 cur=new Node2();
-		cur.data=beg;
-		cur.next=head;
-		head=cur;
-		System.out.println(beg+"element inserted at begining");
 	}
 	static void disp()
 	{
-		System.out.println("elements are");
 		Node2 ptr=head;
-		while(ptr!=null)
+		System.out.println("elements are :");
+		System.out.println(ptr.data);
+		ptr=ptr.next;
+		while(ptr!=head)
 		{
 			System.out.println(ptr.data);
 			ptr=ptr.next;
 		}
+
 	}
 }
-class Nodesuperinsert
+class Nodesuperstatic1
 {
-	public static void main (String arg[])
+	public static void main(String args[])
 	{
-		Nodetest.create1();
+		Nodetest.create();
 		Nodetest.disp();
-		Nodetest.inesrtbeg(5);
-		Nodetest.disp();
+
 	}
 }
